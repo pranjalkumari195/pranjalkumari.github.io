@@ -1,0 +1,184 @@
+/* Basic reset */
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--accent:#ff007f;--bg:#060606;--muted:#cfcfcf}
+body{font-family: 'Poppins',sans-serif;background:var(--bg);color:#fff;line-height:1.5}
+.container{width:90%;max-width:1200px;margin:0 auto}
+
+
+/* NAVBAR */
+.navbar{display:flex;align-items:center;justify-content:space-between;padding:20px 40px}
+.logo{font-size:26px;font-weight:700}
+.logo span{color:var(--accent)}
+.nav-links{list-style:none;display:flex;gap:22px}
+.nav-links a{text-decoration:none;color:#fff;font-weight:600}
+.nav-links a:hover{color:var(--accent)}
+.subscribe-btn{background:var(--accent);color:#fff;padding:10px 18px;border-radius:26px;text-decoration:none}
+
+
+/* HERO */
+.hero{height:92vh;background:url('assets/profile.jpg') center/cover no-repeat;position:relative;display:flex;align-items:center}
+.hero .overlay{position:absolute;inset:0;background:rgba(0,0,0,0.6)}
+.content{position:relative;z-index:2;padding-left:80px;max-width:700px}
+.intro{color:var(--accent);font-size:20px;margin-bottom:6px}
+.name{font-size:72px;margin:0 0 6px}
+.name span{color:var(--accent)}
+.role{font-size:22px;margin-bottom:12px}
+.tag{margin-bottom:22px;color:var(--muted)}
+.cta-row{display:flex;align-items:center;gap:18px}
+.download-large{display:inline-block;padding:16px 28px;border-radius:35px;border:2px solid var(--accent);text-decoration:none;color:#fff;font-weight:600}
+.download-large:hover{background:var(--accent);color:#fff}
+.download-small{display:inline-block;padding:10px 18px;border-radius:30px;background:var(--accent);text-decoration:none;color:#fff}
+
+
+/* Pages common */
+.page-bg{background:#0a0a0a}
+.section{padding:60px 0}
+.about-section .about-card{display:flex;gap:30px;align-items:center}
+.about-photo{width:320px;border-radius:10px;object-fit:cover}
+.about-text h2{font-size:28px;margin-bottom:12px}
+
+
+/* Projects */
+.projects-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px;margin-top:20px}
+.project-card{background:rgba(255,255,255,0.03);padding:18px;border-radius:10px}
+.project-link{display:inline-block;margin-top:10px;color:var(--accent);text-decoration:none}
+
+
+/* Contact form */
+.contact-form{display:flex;flex-direction:column;gap:12px;max-width:540px}
+.contact-form input,.contact-form textarea{padding:12px;border-radius:8px;border:1px solid rgba(255,255,255,0.08);background:transparent;color:#fff}
+
+
+.mini-footer{padding:20px 0;text-align:center;color:#bdbdbd}
+
+
+/* Responsive */
+@media(max-width:800px){
+.name{font-size:44px}
+.navbar{padding:16px}
+.content{padding-left:20px}
+.download-large{display:none}
+}
+/* Modal Styles */
+.modal {
+  display: none; /* hidden by default */
+  position: fixed;
+  z-index: 1000;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  overflow: auto;
+  background-color: rgba(0,0,0,0.7);
+}
+
+.modal-content {
+  background-color: #111;
+  margin: 10% auto;
+  padding: 30px;
+  border-radius: 12px;
+  width: 90%;
+  max-width: 400px;
+  text-align: center;
+  color: #fff;
+  box-shadow: 0 0 20px #ff007f;
+}
+
+.modal-content input {
+  width: 80%;
+  padding: 12px;
+  margin: 12px 0;
+  border-radius: 6px;
+  border: none;
+  outline: none;
+}
+
+.modal-content button {
+  padding: 10px 20px;
+  border-radius: 25px;
+  border: none;
+  background: #ff007f;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.modal-content button:hover {
+  background: #e60073;
+}
+
+.modal .close {
+  color: #fff;
+  float: right;
+  font-size: 28px;
+  cursor: pointer;
+  margin-top: -12px;
+}
+/* Modal Styles with Fade Animation */
+.modal {
+  display: none; /* hidden by default */
+  position: fixed;
+  z-index: 1000;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  overflow: auto;
+  background-color: rgba(0,0,0,0.7);
+  opacity: 0;
+  transition: opacity 0.4s ease;
+}
+
+.modal.show {
+  display: block;
+  opacity: 1;
+}
+
+.modal-content {
+  background-color: #111;
+  margin: 10% auto;
+  padding: 30px;
+  border-radius: 12px;
+  width: 90%;
+  max-width: 400px;
+  text-align: center;
+  color: #fff;
+  box-shadow: 0 0 20px #ff007f;
+  transform: translateY(-30px);
+  transition: transform 0.4s ease;
+}
+
+.modal.show .modal-content {
+  transform: translateY(0);
+}
+
+.modal-content input {
+  width: 80%;
+  padding: 12px;
+  margin: 12px 0;
+  border-radius: 6px;
+  border: none;
+  outline: none;
+}
+
+.modal-content button {
+  padding: 10px 20px;
+  border-radius: 25px;
+  border: none;
+  background: #ff007f;
+  color: #fff;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.modal-content button:hover {
+  background: #e60073;
+}
+
+.modal .close {
+  color: #fff;
+  float: right;
+  font-size: 28px;
+  cursor: pointer;
+  margin-top: -12px;
+}
